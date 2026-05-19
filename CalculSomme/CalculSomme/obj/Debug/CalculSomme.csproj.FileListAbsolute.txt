@@ -1,0 +1,10 @@
+C:\Users\user\Documents\Visual Studio 2012\Projects\CalculSomme\CalculSomme\bin\Debug\CalculSomme.exe.config
+D:\Projects\ISSNT GL\Csharp\CalculSomme\CalculSomme\bin\Debug\CalculSomme.exe.config
+D:\Projects\ISSNT GL\Csharp\CalculSomme\CalculSomme\bin\Debug\CalculSomme.exe
+D:\Projects\ISSNT GL\Csharp\CalculSomme\CalculSomme\bin\Debug\CalculSomme.pdb
+D:\Projects\ISSNT GL\Csharp\CalculSomme\CalculSomme\obj\Debug\CalculSomme.csprojResolveAssemblyReference.cache
+D:\Projects\ISSNT GL\Csharp\CalculSomme\CalculSomme\obj\Debug\CalculSomme.Form1.resources
+D:\Projects\ISSNT GL\Csharp\CalculSomme\CalculSomme\obj\Debug\CalculSomme.Properties.Resources.resources
+D:\Projects\ISSNT GL\Csharp\CalculSomme\CalculSomme\obj\Debug\CalculSomme.csproj.GenerateResource.Cache
+D:\Projects\ISSNT GL\Csharp\CalculSomme\CalculSomme\obj\Debug\CalculSomme.exe
+D:\Projects\ISSNT GL\Csharp\CalculSomme\CalculSomme\obj\Debug\CalculSomme.pdb
